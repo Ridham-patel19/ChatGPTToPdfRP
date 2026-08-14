@@ -1,0 +1,14 @@
+bin/
+obj/
+
+.vs/
+*.user
+*.suo
+
+# Environment variables / secrets
+.env
+appsettings.Development.json
+
+# OS files
+.DS_Store
+Thumbs.db
